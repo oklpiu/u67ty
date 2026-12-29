@@ -12,6 +12,7 @@ jQuery.cookie = function(name, value, options) {
         }
         var expires = '';
         if (options.expires && (typeof options.expires == 'number' || options.expires.toUTCString)) {
+			
             var date;
             if (typeof options.expires == 'number') {
                 date = new Date();
